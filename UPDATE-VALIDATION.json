@@ -1,0 +1,26 @@
+{
+  "local_link_errors": [],
+  "obsolete_offer_scan": [],
+  "article_urls_retained": 9,
+  "assessment_html_routes": "redirect fallbacks only; original sources archived outside release",
+  "cloudflare": "static directory at repository root; _redirects included",
+  "browser_visual_verification": "not completed in this environment",
+  "booking_completion": "not verified",
+  "legal_current_hashes": {
+    "privacy-policy.html": "b011fa774a3b854e73abecf57143913b61e6e5438f434b3221a7754f5924f48c",
+    "terms-of-use.html": "9cfa9d3d13a43ab9f90852e18b1ec1a31596ecc544ca71e8c19632ba07dedf44"
+  },
+  "changed_articles": [
+    "blog/index.html",
+    "blog/invisible-risk-important-signals.html",
+    "blog/improvement-illusion.html",
+    "blog/knowledge-management-hidden-accellerator.html",
+    "blog/new-standard-saas-onboarding.html",
+    "blog/great-people-cant-save-broken-onboarding.html",
+    "blog/ai-wont-replace-onboarding.html",
+    "blog/hero-dependence-biggest-risk.html",
+    "blog/knowledge-decay-loop.html",
+    "blog/scope-creep-trap.html"
+  ],
+  "control_heading_consistency": "Passed; Staff Acceleration presented as outcome"
+}
